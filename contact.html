@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Контакти — CinemaWave</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-inner">
+        <div class="logo">CinemaWave</div>
+        <div class="burger" id="burger">☰</div>
+
+        <nav class="nav" id="nav">
+            <a href="index.html">Головна</a>
+            <a href="about.html">Про нас</a>
+            <a href="schedule.html">Розклад</a>
+            <a href="contact.html">Контакти</a>
+        </nav>
+    </div>
+</header>
+
+<section class="contacts container">
+
+    <div class="contacts-top">
+        <h1>Контакти</h1>
+        <p>Ми завжди раді відповісти на ваші запитання</p>
+    </div>
+
+    <div class="contact-grid">
+
+        <!-- АДРЕСА -->
+        <div class="contact-card">
+            <h3>📍 Адреса</h3>
+            <p>вул. Майора Борищака, 15<br>Кременчук, Україна</p>
+            <a href="#" class="contact-btn">Показати на карті</a>
+        </div>
+
+        <!-- ТЕЛЕФОН -->
+        <div class="contact-card highlight">
+            <h3>📞 Телефон</h3>
+            <p>
+                +380 44 123 4567<br>
+                +380 67 123 4567
+            </p>
+            <a href="tel:+380441234567" class="contact-btn">Зателефонувати</a>
+        </div>
+
+        <!-- EMAIL -->
+        <div class="contact-card">
+            <h3>✉️ Email</h3>
+            <p>
+                info@cinemawave.ua<br>
+                support@cinemawave.ua
+            </p>
+            <a href="mailto:info@cinemawave.ua" class="contact-btn">Написати</a>
+        </div>
+
+    </div>
+
+    <!-- КАРТА -->
+    <div class="map">
+        <iframe 
+            src="https://maps.google.com/maps?q=Кременчук&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            loading="lazy">
+        </iframe>
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
